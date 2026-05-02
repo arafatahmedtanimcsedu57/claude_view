@@ -84,24 +84,7 @@ subscription state).
 
 Node.js + TypeScript (`tsx`) · Hono (`@hono/node-server`) · uPlot · Tailwind (CDN) · Biome
 
-## Layout
 
-```
-src/
-  parser/    walk + parse jsonl, pricing, aggregations
-  routes/    Hono SSR routes + JSON API
-  ui/        layout, components, client-side chart glue
-  config.ts  env-overridable PORT / CLAUDE_DIR; locked BIND_HOST
-  server.ts  entrypoint
-docs/
-  PLAN.md          full PRD + v1 plan + roadmap
-  REQUIREMENTS.md  REQ rows by version (v1..v6)
-openspec/
-  changes/   draft & archived OpenSpec change proposals
-  specs/     live capability specs
-tests/
-  fixtures/  checked-in sample jsonl for npm test
-```
 
 ## License
 
