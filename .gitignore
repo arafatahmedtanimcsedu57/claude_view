@@ -1,0 +1,16 @@
+node_modules/
+openspec/
+docs/
+.claude/
+CLAUDE.md
+.DS_Store
+*.log
+.env
+.env.local
+dist/
+tests/
+tests-e2e/
+coverage/
+.idea/
+.vscode/
+test.ts

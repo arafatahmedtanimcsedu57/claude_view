@@ -1,0 +1,58 @@
+{
+  "name": "claude-view",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local read-only observability dashboard for Claude Code: per-turn cost, cache hit/miss, and per-project burn read from ~/.claude/projects/*.jsonl session logs.",
+  "keywords": [
+    "claude",
+    "claude-code",
+    "anthropic",
+    "observability",
+    "cost-tracking",
+    "prompt-caching",
+    "dashboard",
+    "cli-tool"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/arafatahmedtanim/claude_view.git"
+  },
+  "homepage": "https://github.com/arafatahmedtanim/claude_view#readme",
+  "bugs": {
+    "url": "https://github.com/arafatahmedtanim/claude_view/issues"
+  },
+  "files": [
+    "src",
+    "docs",
+    "tests/fixtures",
+    "biome.json",
+    "tsconfig.json",
+    "test.ts",
+    "LICENSE",
+    "README.md",
+    ".env.example"
+  ],
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "start": "tsx src/server.ts",
+    "format": "biome format --write .",
+    "lint": "biome check .",
+    "test": "tsx test.ts"
+  },
+  "dependencies": {
+    "hono": "^4.6.14",
+    "@hono/node-server": "^1.13.7",
+    "uplot": "^1.6.31"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^1.9.4",
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
